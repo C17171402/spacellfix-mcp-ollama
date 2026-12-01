@@ -2,7 +2,7 @@
 
 En esta práctica implementé un servidor **MCP (Model Context Protocol)** sobre HTTP en Laravel (PHP) y un cliente de chat en consola conectado a **Ollama local** con el modelo `qwen2.5:7b`.
 
-Las herramientas consultan y guardan datos reales de mi taller de reparación de celulares (**SpacellFix**), dejando que el modelo decida cuándo invocar cada herramienta sin usar `if/else`:
+Las herramientas consultan y guardan datos reales de mi taller de reparación de celulares (**SpacellFix**), dejando que el modelo decida cuándo invocar cada herramienta.
 
 `Usuario -> Cliente chat -> Ollama (qwen2.5:7b) -> Llamada MCP -> Herramienta (BD) -> Ollama -> Respuesta`
 
