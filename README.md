@@ -10,7 +10,7 @@ Las herramientas consultan y guardan datos reales de mi taller de reparación de
 
 ## Herramientas disponibles en el servidor MCP
 
-1. `consultar_precios_reparacion`: busca precios por modelo, servicio y calidad en la base de datos (sin exponer el costo interno de la pieza).
+1. `consultar_precios_reparacion`: busca precios por modelo, servicio y calidad en la base de datos.
 2. `consultar_estado_orden`: consulta el estado real de una reparación a partir de su folio (`SF-...`, `GAR-...` u `OS-...`).
 3. `generar_cotizacion_formal`: guarda una cotización formal en la base de datos y regresa su folio y vigencia.
 4. `consultar_politicas_taller`: devuelve horario, ubicación, diagnóstico gratuito, garantía y días de resguardo.
@@ -22,7 +22,7 @@ Las herramientas consultan y guardan datos reales de mi taller de reparación de
 ### Requisitos
 - PHP 8.3+ y Composer
 - Ollama instalado en local
-- SQLite (viene por defecto para correr rápido) o MySQL 8+
+- MySQL 8+
 
 ### 1. Instalar dependencias y configuración
 ```powershell
