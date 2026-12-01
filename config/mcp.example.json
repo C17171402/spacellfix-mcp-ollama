@@ -1,0 +1,12 @@
+{
+    "mcp": {
+        "protocol": "http",
+        "host": "127.0.0.1",
+        "port": 8085,
+        "path": "/mcp"
+    },
+    "llm": {
+        "ollama_base_url": "http://127.0.0.1:11434",
+        "model": "qwen2.5:7b"
+    }
+}
